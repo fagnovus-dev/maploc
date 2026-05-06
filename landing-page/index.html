@@ -1,52 +1,82 @@
 <!doctype html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Maploc — Encuentra servicios locales de confianza</title>
-        <meta
-        name="description"
-        content="Maploc conecta a personas con profesionales locales de confianza: plomeros, sastres, pintores, electricistas y más. Próximamente en tu ciudad."
-        />
-        <meta name="robots" content="index, follow" />
-        <meta property="og:title" content="Maploc — Servicios locales, sin complicaciones" />
-        <meta property="og:description" content="Encuentra profesionales locales de confianza cerca de ti. Próximamente." />
-        <meta property="og:type" content="website" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link rel="stylesheet" href="style.css">
-        <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=DM+Sans:wght@400;500&display=swap"
-        rel="stylesheet"
-        />
-        <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-        />
-        <link rel="icon" href="./img/favicon_secundario.png" type="image/png">
-    </head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maploc — Encuentra servicios locales de confianza</title>
+    <meta
+      name="description"
+      content="Maploc conecta a personas con profesionales locales de confianza: plomeros, sastres, pintores, electricistas y más. Próximamente en tu ciudad."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta
+      property="og:title"
+      content="Maploc — Servicios locales, sin complicaciones"
+    />
+    <meta
+      property="og:description"
+      content="Encuentra profesionales locales de confianza cerca de ti. Próximamente."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="icon" href="./img/favicon_secundario.png" type="image/png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
   <body>
     <div class="full-width-banner"></div>
-    <div
-      class="full-banner reveal"
-      role="region"
-      aria-label="Lanzamiento banner"
-    >
-      <div class="banner-content">
-        <div class="banner-badge reveal reveal-delay-1">
-          <span class="pulse-dot"></span> 🚀 Lanzamiento oficial
+
+    <!-- COMING SOON SECTION -->
+    <section class="coming-soon" aria-labelledby="cs-title">
+      <div class="container">
+        <div class="cs-tag">
+          <span class="live-dot" aria-hidden="true"></span>Próximo Lanzamiento
         </div>
-        <h2 class="reveal reveal-delay-2">Maploc está por abrir</h2>
-        <p class="reveal reveal-delay-2">
-          Sí eres profesional de oficio y deseas tener presencia digital, podrás
-          registrate gratuitamente y mostrar tu trabajo a más clientes, consulta
-          más información
-        </p>
-        <a href="#problema" class="banner-btn reveal reveal-delay-3""
-          >Saber más → </a
-        >
+        <h2 id="cs-title">Estamos construyendo MapLoc</h2>
+        <p>Nuestra plataforma está en fase final de desarrollo.</p>
+        <div class="countdown" role="timer">
+          <div class="count-block">
+            <div class="count-num" id="days">00</div>
+            <div class="count-label">Días</div>
+          </div>
+          <div class="count-sep">:</div>
+          <div class="count-block">
+            <div class="count-num" id="hours">00</div>
+            <div class="count-label">Horas</div>
+          </div>
+          <div class="count-sep">:</div>
+          <div class="count-block">
+            <div class="count-num" id="minutes">00</div>
+            <div class="count-label">Minutos</div>
+          </div>
+          <div class="count-sep">:</div>
+          <div class="count-block">
+            <div class="count-num" id="seconds">00</div>
+            <div class="count-label">Segundos</div>
+          </div>
+        </div>
+        <div class="countdown-message">
+          <a
+            class="btn-primary"
+            style="background: var(--orange-red); color: #fff"
+          >
+            <i
+              class="fas fa-calendar-alt"
+              style="margin-right: 8px; color: #ffffff"
+            ></i>
+            Lanzamiento estimado: Junio 2026
+          </a>
+        </div>
       </div>
-    </div>
+    </section>
 
     <!-- HERO -->
     <header class="hero" role="banner">
@@ -54,8 +84,8 @@
         <div class="hero-grid">
           <div class="hero-content">
             <div class="hero-badge" aria-label="Próximamente">
-              <span class="pulse" aria-hidden="true"></span>
-              Próximamente en tu ciudad
+              <span class="pulse" aria-hidden="true"></span> Próximamente en tu
+              ciudad
             </div>
             <h1>El servicio que<br />necesitas, <em>cerca de ti</em></h1>
             <p class="hero-sub">
@@ -64,17 +94,10 @@
               pintores, sastres y más.
             </p>
             <div class="hero-actions">
-              <a class="btn-primary">Podrás buscar cerca de ti </a>
-              <!-- <a href="#registro" class="btn-secondary" id="soy-profesional"
-                >Soy profesional →</a
-              > -->
+              <a class="btn-primary">Podrás buscar cerca de ti</a>
             </div>
           </div>
           <div class="hero-visual" aria-hidden="true">
-            <!-- <div class="floating-badge top">
-              <span class="dot green"></span>
-              Luis conectado — Plomero
-            </div> -->
             <div class="hero-card-main">
               <div class="service-grid">
                 <div class="service-chip">
@@ -94,10 +117,6 @@
                   Sastrería
                 </div>
               </div>
-              <!-- <div class="hero-search">
-                <div class="search-icon" aria-hidden="true"></div>
-                Busca un servicio en Guadalajara…
-              </div> -->
             </div>
             <div class="floating-badge bottom">
               <span class="dot amber"></span>50+ profesionales ya registrados
@@ -117,14 +136,12 @@
         <div class="proof-divider" aria-hidden="true"></div>
         <div class="proof-stat">
           <div class="num">100%</div>
-          <div class="label">
-            Registro gratuito para profesionales de oficio
-          </div>
+          <div class="label">Datos actualizados</div>
         </div>
         <div class="proof-divider" aria-hidden="true"></div>
         <div class="proof-stat">
           <div class="num">0</div>
-          <div class="label">Conocimiento técnico necesario</div>
+          <div class="label">Intermediarios inecesarios</div>
         </div>
       </div>
     </section>
@@ -143,9 +160,7 @@
         <div class="steps-grid">
           <div class="step reveal reveal-delay-1">
             <div class="step-num">01</div>
-            <div class="feature-card">
-              <i class="fas fa-map-pin"></i>
-            </div>
+            <div class="feature-card"><i class="fas fa-map-pin"></i></div>
             <h3>Busca</h3>
             <p>
               Escribe el servicio que necesitas y tu ubicación. Maploc te
@@ -154,9 +169,7 @@
           </div>
           <div class="step reveal reveal-delay-2">
             <div class="step-num">02</div>
-            <div class="feature-card">
-              <i class="fas fa-comment-dots"></i>
-            </div>
+            <div class="feature-card"><i class="fas fa-comment-dots"></i></div>
             <h3>Conecta</h3>
             <p>
               Revisa perfiles, reseñas y disponibilidad. Contacta directamente
@@ -165,9 +178,7 @@
           </div>
           <div class="step reveal reveal-delay-3">
             <div class="step-num">03</div>
-            <div class="feature-card">
-              <i class="fas fa-handshake"></i>
-            </div>
+            <div class="feature-card"><i class="fas fa-handshake"></i></div>
             <h3>Contrata</h3>
             <p>
               Acuerda los detalles, agenda la visita y listo. Después de cada
@@ -178,7 +189,29 @@
       </div>
     </section>
 
-    <!-- PROBLEM, STEPS, PROFESSIONALS -->
+    <!-- BANNER -->
+    <div
+      class="full-banner reveal"
+      role="region"
+      aria-label="Lanzamiento banner"
+    >
+      <div class="banner-content">
+        <div class="banner-badge reveal reveal-delay-1">
+          <span class="pulse-dot"></span> 🚀 Atención profesionales de oficio
+        </div>
+        <h2 class="reveal reveal-delay-2">Maploc está por abrir</h2>
+        <p class="reveal reveal-delay-2">
+          Sí eres profesional de oficio y deseas tener presencia digital, podrás
+          registrate gratuitamente y mostrar tu trabajo a más clientes, consulta
+          más información
+        </p>
+        <a href="#problema" class="banner-btn reveal reveal-delay-3"
+          >Saber más →</a
+        >
+      </div>
+    </div>
+
+    <!-- PROBLEM -->
     <section id="problema" class="problem" aria-labelledby="problem-title">
       <div class="container">
         <p class="section-tag reveal">El problema</p>
@@ -212,7 +245,7 @@
       </div>
     </section>
 
-    <!-- INFO FOR PROFESSIONALS-->
+    <!-- INFO FOR PROFESSIONALS -->
     <section id="profesional" class="professionals" aria-labelledby="pro-title">
       <div class="container">
         <div class="pro-grid">
@@ -292,68 +325,7 @@
                 ><span class="tag">Emergencias</span>
               </div>
             </div>
-            <!-- <div class="floating-notif">
-              <div class="notif-icon">🔔</div>
-              <div class="notif-text">
-                <strong>Nueva solicitud</strong
-                ><span>Instalación en Col. Americana</span>
-              </div>
-            </div> -->
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- COMING SOON SECTION -->
-    <section class="coming-soon" aria-labelledby="cs-title">
-      <div class="container">
-        <div class="cs-tag">
-          <span class="live-dot" aria-hidden="true"></span>Próximo Lanzamiento
-        </div>
-        <h2 id="cs-title">Estamos construyendo MapLoc</h2>
-        <p>
-          Nuestra plataforma está en fase final de desarrollo. Regístrate para
-          ser de los primeros en acceder.
-        </p>
-        <div class="countdown" role="timer">
-          <div class="count-block">
-            <div class="count-num" id="days">00</div>
-            <div class="count-label">Días</div>
-          </div>
-          <div class="count-sep">:</div>
-          <div class="count-block">
-            <div class="count-num" id="hours">00</div>
-            <div class="count-label">Horas</div>
-          </div>
-          <div class="count-sep">:</div>
-          <div class="count-block">
-            <div class="count-num" id="minutes">00</div>
-            <div class="count-label">Minutos</div>
-          </div>
-          <div class="count-sep">:</div>
-          <div class="count-block">
-            <div class="count-num" id="seconds">00</div>
-            <div class="count-label">Segundos</div>
-          </div>
-        </div>
-        <div class="countdown-message">
-          <a
-            class="btn-primary"
-            style="background: var(--orange-red); color: #fff"
-          >
-            <i
-              class="fas fa-calendar-alt"
-              style="margin-right: 8px; color: #ffffff"
-            ></i>
-            Lanzamiento estimado: Abril 2026
-          </a>
-
-          <!-- <a
-            href="#registro"
-            class="btn-primary"
-            style="background: var(--orange-red); color: #fff"
-            >Quiero ser de los primeros</a
-          > -->
         </div>
       </div>
     </section>
@@ -363,30 +335,31 @@
       <div class="container" style="text-align: center">
         <p class="section-tag reveal">Lista de espera</p>
         <h2 class="section-title reveal reveal-delay-1" id="form-title">
-          Sé de los primeros<br />en acceder
+          Se de los primeros<br />en mostrar tu trabajo
         </h2>
         <p class="section-sub reveal reveal-delay-2" style="margin: 0 auto">
-          Regístrate hoy y obtén acceso anticipado cuando lancemos en tu ciudad.
-          Sin spam, lo prometemos.
+          Regístrate hoy y serás de los primero en tener presencia digital
+          cuando lancemos en tu ciudad. Sin spam, lo prometemos.
         </p>
         <div class="lead-form-wrap reveal reveal-delay-2">
           <div id="form-container">
             <div class="toggle-row" role="group">
               <button
                 class="toggle-btn active"
-                id="btn-user"
-                onclick="setType('user')"
-                aria-pressed="true"
-              >
-                Necesito un servicio</button
-              ><button
-                class="toggle-btn"
                 id="btn-pro"
                 onclick="setType('pro')"
                 aria-pressed="false"
               >
                 Ofrezco un servicio
               </button>
+              <!--<button
+                class="toggle-btn"
+                id="btn-user"
+                onclick="setType('user')"
+                aria-pressed="true"
+              >
+                Quiero buscar en Maploc
+              </button>-->
             </div>
             <div class="form-group">
               <label for="name-input">Nombre</label
@@ -461,6 +434,7 @@
         </div>
       </div>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
