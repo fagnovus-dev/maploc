@@ -40,10 +40,3 @@ Estamos probando:
 - La disposición de los profesionales a pagar por servicios de filtrado de clientes potenciales
 
 ---
-
-## 🧠 Modelo de negocio
-
-- **80% de ingresos publicitarios**
-- **20% de servicios de gestión de clientes potenciales para profesionales**
-
----
